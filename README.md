@@ -1,2 +1,2 @@
 # Cafe
-Cafe by Carlvet Igwacho Howard Community College
+ Virtual Cafe POS program by Carlvet Igwacho Howard Community College
